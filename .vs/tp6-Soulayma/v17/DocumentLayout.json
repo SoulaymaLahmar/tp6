@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F920342-DFA4-424F-947E-9D3D23035AD0}|SchoolWebAppClient\\SchoolWebAppClient.csproj|c:\\users\\lenovo\\source\\repos\\tp6-soulayma\\schoolwebappclient\\controllers\\schoolclientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F920342-DFA4-424F-947E-9D3D23035AD0}|SchoolWebAppClient\\SchoolWebAppClient.csproj|solutionrelative:schoolwebappclient\\controllers\\schoolclientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|c:\\users\\lenovo\\source\\repos\\tp6-soulayma\\schoolapi\\models\\schoolclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|solutionrelative:schoolapi\\models\\schoolclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|c:\\users\\lenovo\\source\\repos\\tp6-soulayma\\schoolapi\\models\\schooldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|solutionrelative:schoolapi\\models\\schooldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|c:\\users\\lenovo\\source\\repos\\tp6-soulayma\\schoolapi\\controllers\\schoolscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|solutionrelative:schoolapi\\controllers\\schoolscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|c:\\users\\lenovo\\source\\repos\\tp6-soulayma\\schoolapi\\models\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|solutionrelative:schoolapi\\models\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|c:\\users\\lenovo\\source\\repos\\tp6-soulayma\\schoolapi\\migrations\\20260502145453_secondmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|solutionrelative:schoolapi\\migrations\\20260502145453_secondmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|c:\\users\\lenovo\\source\\repos\\tp6-soulayma\\schoolapi\\migrations\\20260502143955_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5C5F75E-02C5-4BA6-AD20-FBC5D61FCE6F}|schoolAPI\\schoolAPI.csproj|solutionrelative:schoolapi\\migrations\\20260502143955_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 223,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 177,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SchoolClientController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\SchoolWebAppClient\\Controllers\\SchoolClientController.cs",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\Controllers\\SchoolClientController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\SchoolWebAppClient\\Controllers\\SchoolClientController.cs",
+              "RelativeToolTip": "SchoolWebAppClient\\Controllers\\SchoolClientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:20:32.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SchoolClient.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Models\\SchoolClient.cs",
+              "RelativeDocumentMoniker": "schoolAPI\\Models\\SchoolClient.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Models\\SchoolClient.cs",
+              "RelativeToolTip": "schoolAPI\\Models\\SchoolClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T16:44:15.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SchoolDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Models\\SchoolDbContext.cs",
+              "RelativeDocumentMoniker": "schoolAPI\\Models\\SchoolDbContext.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Models\\SchoolDbContext.cs",
+              "RelativeToolTip": "schoolAPI\\Models\\SchoolDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T14:23:24.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SchoolsController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Controllers\\SchoolsController.cs",
+              "RelativeDocumentMoniker": "schoolAPI\\Controllers\\SchoolsController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Controllers\\SchoolsController.cs",
+              "RelativeToolTip": "schoolAPI\\Controllers\\SchoolsController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T15:03:40.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "School.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Models\\School.cs",
+              "RelativeDocumentMoniker": "schoolAPI\\Models\\School.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Models\\School.cs",
+              "RelativeToolTip": "schoolAPI\\Models\\School.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T14:17:56.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260502145453_secondMigration.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Migrations\\20260502145453_secondMigration.cs",
+              "RelativeDocumentMoniker": "schoolAPI\\Migrations\\20260502145453_secondMigration.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Migrations\\20260502145453_secondMigration.cs",
+              "RelativeToolTip": "schoolAPI\\Migrations\\20260502145453_secondMigration.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T14:54:53.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260502143955_initialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Migrations\\20260502143955_initialMigration.cs",
+              "RelativeDocumentMoniker": "schoolAPI\\Migrations\\20260502143955_initialMigration.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\tp6-Soulayma\\schoolAPI\\Migrations\\20260502143955_initialMigration.cs",
+              "RelativeToolTip": "schoolAPI\\Migrations\\20260502143955_initialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T14:39:56.168Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
